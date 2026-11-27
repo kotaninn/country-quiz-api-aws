@@ -107,6 +107,7 @@
 │   └── setup-ec2.md     # EC2版の構築手順
 ├── .gitignore
 └── README.md
+```
 
 ## エンドポイント
 
@@ -122,7 +123,6 @@ cd app
 docker build -t quiz-api .
 docker run -p 8000:8000 quiz-api
 # → http://localhost:8000/quiz
-```
 ```
 
 ## 使用技術
