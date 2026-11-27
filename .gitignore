@@ -1,0 +1,17 @@
+# 認証情報・環境変数（絶対に公開しない）
+.env
+.env.*
+*.pem
+*.key
+.aws/
+credentials
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
